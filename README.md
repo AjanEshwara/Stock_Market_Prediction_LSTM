@@ -58,12 +58,29 @@ The model explains about 90.6% of the variance in the test set. On average, pred
 ## How to Run
 
 ```bash
-git clone [your repo link]
-cd [repo name]
+git clone https://github.com/AjanEshwara/Stock_Market_Prediction_LSTM.git
+cd Stock_Market_Prediction_LSTM
 pip install -r requirements.txt
 jupyter notebook
 ```
 
 Open the notebook and run the cells in order. Keep `AAPL_data.csv` in the project directory.
 
-## Project Structure
+
+## Limitations
+
+- The model uses only historical prices and ignores news, earnings, and macroeconomic events.
+- A low test error does not guarantee future performance.
+- The evaluation covers one stock over one time period.
+- This project is for educational purposes and is not financial advice.
+
+## Future Work
+
+- Add technical indicators such as RSI, MACD, and moving averages.
+- Compare LSTM against GRU, Transformer, and ARIMA models.
+- Add sentiment and multivariate inputs.
+- Use walk-forward validation for more realistic testing.
+
+## Tech Stack
+
+Python, NumPy, Pandas, Matplotlib, Scikit-learn, TensorFlow/Keras
